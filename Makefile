@@ -3,7 +3,11 @@ OUT_DIR := out
 SOURCES := $(wildcard $(SRC_DIR)/*.md)
 OUTPUTS := $(patsubst $(SRC_DIR)/%.md,$(OUT_DIR)/%.html,$(SOURCES))
 
+serve: build  ## run the site as a service
+	node tools/server.js
+
 .PHONY: all deps check build test package clean ci help lint coverage
+
 
 all: test  ## build and test everything (default)
 
