@@ -4,6 +4,6 @@ coverage
 *.tgz
 .git
 .github
-.env
-.env
-.env
+.env*
+.env*
+.env*
